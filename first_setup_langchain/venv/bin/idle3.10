@@ -1,0 +1,5 @@
+#!/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setup_langchain/venv/bin/python3.10
+
+from idlelib.pyshell import main
+if __name__ == '__main__':
+    main()

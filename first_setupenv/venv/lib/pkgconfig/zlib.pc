@@ -1,0 +1,13 @@
+prefix=/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setupenv/venv
+exec_prefix=/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setupenv/venv
+libdir=/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setupenv/venv/lib
+sharedlibdir=/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setupenv/venv/lib
+includedir=/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setupenv/venv/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

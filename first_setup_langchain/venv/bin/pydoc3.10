@@ -1,0 +1,5 @@
+#!/Users/UMASHIVA/work/ai/learnaiagents&agenticai/first_setup_langchain/venv/bin/python3.10
+
+import pydoc
+if __name__ == '__main__':
+    pydoc.cli()
